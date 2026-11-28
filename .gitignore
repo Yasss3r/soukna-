@@ -1,0 +1,45 @@
+# Node dependencies
+node_modules/
+*/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js build output & cache
+.next/
+*/.next/
+out/
+build/
+dist/
+.vercel/
+
+# PHP Composer dependencies
+vendor/
+backend/vendor/
+
+# Local Environment Variables & Secrets (Keep .env.example)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+!*.example
+
+# Database files
+database/*.sqlite
+database/*.sqlite-journal
+database/*.db
+
+# Uploads media (preserve directory structure with .gitkeep)
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/.htaccess
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
